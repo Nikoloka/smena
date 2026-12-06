@@ -82,19 +82,20 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .pv .ha.mn0{text-shadow:0 0 18px rgba(245,245,247,.68)!important}
 .pv .tg.mn0,.pv .atv.mn0,.pv .pp.gr.mn0,.pv .pill.ok .mn0{text-shadow:0 0 11px rgba(52,211,153,.66)!important}
 .pv .tr.mn0{text-shadow:0 0 11px rgba(253,164,175,.66)!important}
-.pv .cta:not(.lg) .mn0{text-shadow:0 0 10px rgba(7,8,11,.62)!important}
+.pv .cta:not(.lg):not(.ok-st) .mn0{text-shadow:0 0 10px rgba(7,8,11,.62)!important}
+.pv .cta.ok-st .mn0{text-shadow:0 0 11px rgba(52,211,153,.66)!important}
 .esl{stroke-dasharray:28;stroke-dashoffset:28;transition:stroke-dashoffset .3s cubic-bezier(.22,1,.36,1)}
 .epu{transform-origin:12px 12px;transition:transform .26s cubic-bezier(.22,1,.36,1),opacity .22s ease}
 .ib.on .esl{stroke-dashoffset:0}.ib.on .epu{transform:scale(.22);opacity:0}
 
 /* Top Header */
-.hd{display:grid;grid-template-columns:76px 1fr 76px;align-items:center;gap:4px}
+.hd{display:grid;grid-template-columns:82px 1fr 82px;align-items:center;gap:4px}
 .hdl,.hdr{display:flex;align-items:center;gap:6px}.hdr{justify-content:flex-end}
-.ib{width:33px;height:33px;border-radius:9999px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.68);flex-shrink:0}
+.ib{width:36px;height:36px;border-radius:9999px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.68);flex-shrink:0}
 .ib:hover{color:#fff;border-color:var(--bds)}
 .ib.on{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.32);color:#fff}
 .mn{display:flex;align-items:center;justify-content:center;gap:2px;min-width:0}
-.na{width:26px;height:26px;border-radius:9999px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.52);flex-shrink:0}
+.na{width:34px;height:34px;border-radius:9999px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.52);flex-shrink:0}
 .na:hover{background:rgba(255,255,255,.07);color:#fff}
 .ml{text-align:center;min-width:0;flex:1;max-width:176px}
 .mt{font-size:15.5px;font-weight:500;letter-spacing:-.02em;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -176,7 +177,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .chl-c{font-size:11px;font-weight:500;color:rgba(255,255,255,.72);padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);white-space:nowrap}
 .chr{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .cal-act{
-  height:26px;display:inline-flex;align-items:center;gap:5px;padding:0 9px;border-radius:999px;
+  height:30px;display:inline-flex;align-items:center;gap:5px;padding:0 10px;border-radius:999px;
   font-size:11px;font-weight:500;
   background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.86);
 }
@@ -234,8 +235,8 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 
 /* Day details + Manual Lock + Piecework */
 .dc{padding:16px;display:flex;flex-direction:column;gap:12px}
-.dch{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.dtl{font-size:15px;font-weight:500;line-height:1.25}
+.dch{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.dtl{font-size:14.5px;font-weight:500;line-height:1.22}
 .dmt{font-size:11.5px;color:var(--m);margin-top:2px}
 .dr2{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .pp{padding:5px 10px;border-radius:999px;font-size:12px;font-weight:500;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.06);color:#fff;white-space:nowrap;flex-shrink:0}
@@ -259,14 +260,17 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 
 .cta{width:100%;padding:12px 14px;border-radius:14px;font-size:13.5px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;color:#07080B}
 .cta.lg{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#fff;font-weight:500}
+.cta.ok-st{background:var(--gs);border:1px solid var(--gbd);color:#6EE7B7;font-weight:500;cursor:default}
+.cta.ok-st:active{transform:none}
+.cta>span:last-child{white-space:nowrap;flex-shrink:0}
 .ctl{display:flex;align-items:center;gap:8px;min-width:0;text-align:left}
 .cr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.cb{padding:9px 4px;border-radius:12px;font-size:12.5px;font-weight:500;color:rgba(255,255,255,.84);text-align:center}
+.cb{padding:10px 4px;border-radius:12px;font-size:12.5px;font-weight:500;color:rgba(255,255,255,.84);text-align:center}
 .th{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--m);margin-bottom:6px}
 .tg2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .tx{padding:9px 12px;display:block;min-width:0;overflow:hidden}
 .tx span{display:block;font-size:10px;color:var(--m)}
-.ti2{width:100%;min-width:0;max-width:100%;height:26px;line-height:26px;padding:0;background:transparent;border:none;color:#fff;font-size:16px;font-weight:500;margin-top:2px;outline:none;color-scheme:dark;display:block}
+.ti2{width:100%;min-width:0;max-width:100%;height:28px;line-height:28px;padding:0;background:transparent;border:none;color:#fff;font-size:16px;font-weight:500;margin-top:2px;outline:none;color-scheme:dark;display:block;appearance:none;-webkit-appearance:none;text-align:left}
 .hlb{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;border-radius:13px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);font-size:11.5px;line-height:1.35}
 
 /* Piecework block */
@@ -279,10 +283,10 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .pw-sum{font-size:13.5px;font-weight:600;color:var(--g);white-space:nowrap;flex-shrink:0}
 .pw-bot{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .pw-sub{font-size:11px;color:var(--m)}
-.pw-st{display:flex;align-items:center;gap:5px;flex-shrink:0}
-.st-btn{width:27px;height:27px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#fff}
+.pw-st{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.st-btn{width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:#fff}
 .st-btn:hover{background:rgba(255,255,255,.16)}
-.st-qty{width:40px;height:27px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);text-align:center;font-size:13.5px;font-weight:600;color:#fff;outline:none;font-family:inherit}
+.st-qty{width:48px;height:34px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);text-align:center;font-size:16px;font-weight:600;color:#fff;outline:none;font-family:inherit}
 .pw-chips{display:flex;flex-wrap:wrap;gap:6px}
 .pchip{padding:6px 10px;border-radius:99px;font-size:11.5px;font-weight:500;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.04);color:rgba(255,255,255,.84);display:inline-flex;align-items:center;gap:5px}
 .pchip:hover{border-color:#fff;background:rgba(255,255,255,.10);color:#fff}
@@ -299,7 +303,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .tnm{font-size:13.5px;font-weight:500;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .ts0{font-size:11px;color:var(--m);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .trt{text-align:right;flex-shrink:0}
-.tsm{font-size:14.5px;font-weight:500}
+.tsm{font-size:14.5px;font-weight:500;white-space:nowrap;flex-shrink:0}
 .tot{font-size:10.5px;color:var(--m);margin-top:1px}.tot.pos{color:var(--g)}
 .tsk{display:inline-flex;align-items:center;gap:3px;padding:1.5px 7px;border-radius:99px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);color:#F5F5F7;font-size:9.5px;font-weight:500}
 .tbr{height:2.5px;width:100%;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
@@ -318,21 +322,23 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .atv{font-size:17px;font-weight:500;color:var(--g);white-space:nowrap}
 
 /* Thumb-zone Bottom Interactive Toast */
-.tan{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);left:50%;transform:translateX(-50%);z-index:120;display:flex;flex-direction:column-reverse;align-items:center;gap:6px;pointer-events:none;max-width:calc(100vw - 24px)}
+.tan{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);left:50%;transform:translateX(-50%);z-index:120;display:flex;flex-direction:column-reverse;align-items:center;gap:6px;pointer-events:none;width:calc(100vw - 24px);max-width:416px}
 @keyframes fti{from{opacity:0;transform:translateY(10px) scale(.95)}to{opacity:1;transform:translateY(0) scale(1)}}
 .dto{
-  display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:8px 15px;border-radius:999px;font-size:12px;font-weight:500;
+  display:inline-flex;align-items:center;gap:9px;max-width:100%;padding:9px 14px;border-radius:20px;font-size:12px;font-weight:500;line-height:1.3;
   background:linear-gradient(180deg,rgba(26,29,37,.97),rgba(14,16,22,.98));border:1px solid rgba(255,255,255,.20);
   box-shadow:0 14px 36px rgba(0,0,0,.62);animation:fti .22s cubic-bezier(.22,1,.36,1);transition:opacity .22s,transform .22s;
 }
-.dto.has-u{pointer-events:auto;padding-right:6px}
+.dto>span{min-width:0}
+.dto.has-u{pointer-events:auto;padding-right:7px}
 .dto.out{opacity:0;transform:translateY(10px) scale(.96)}
 .dto.pos{color:#6EE7B7;border-color:rgba(52,211,153,.38)}.dto.neg{color:#FDA4AF;border-color:rgba(253,164,175,.38)}
-.dto-u{padding:4.5px 11px;border-radius:999px;background:#fff;color:#07080B;font-size:11px;font-weight:600}
+.dto-u{padding:5px 11px;border-radius:999px;background:#fff;color:#07080B;font-size:11px;font-weight:600;flex-shrink:0;white-space:nowrap}
 
 /* Modals (symmetric 18px padding) */
 .mw{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,12px) + 12px) 16px calc(env(safe-area-inset-bottom,12px) + 12px);pointer-events:none}
 .mw.top{z-index:85}
+.mw.top2{z-index:92}
 .mb{position:absolute;inset:0;background:rgba(7,8,11,.76);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);opacity:0;transition:opacity .22s}
 .md{
   position:relative;z-index:1;width:100%;max-width:400px;max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 32px);
@@ -354,7 +360,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .sbt{display:flex;justify-content:space-between;align-items:center;gap:4px}
 .slb{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--m);display:block}
 .alk{font-size:10px;color:var(--m);text-decoration:underline;flex-shrink:0}
-.sin{width:100%;min-width:0;max-width:100%;height:26px;line-height:26px;padding:0;background:transparent;border:none;color:#fff;font-size:16px;font-weight:500;margin-top:3px;outline:none;color-scheme:dark;display:block}
+.sin{width:100%;min-width:0;max-width:100%;height:26px;line-height:26px;padding:0;background:transparent;border:none;color:#fff;font-size:16px;font-weight:500;margin-top:3px;outline:none;color-scheme:dark;display:block;appearance:none;-webkit-appearance:none;text-align:left}
 .sin::placeholder{color:rgba(255,255,255,.30)}
 .pk-trig{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:4px;font-size:14px;font-weight:500;color:#fff}
 .srw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:3px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
@@ -402,18 +408,24 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 
 /* Summary / Report / Undo log */
 .sumbox{padding:11px 12px;border-radius:15px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);display:flex;flex-direction:column;gap:6px;font-size:12.5px}
-.srow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.srow>*:first-child{min-width:0}
+.srow>*:last-child{white-space:nowrap;flex-shrink:0}
 .srow.big{padding-top:7px;margin-top:2px;border-top:1px solid rgba(255,255,255,.08);font-size:15px;font-weight:600}
 .rh0{padding:17px 15px;border-radius:20px;text-align:center;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.18)}
-.rs0{font-size:34px;font-weight:500;color:#fff;margin-top:8px;letter-spacing:-.03em}
-.rr0{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 11px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-size:12px}
+.rs0{font-size:34px;font-weight:500;color:#fff;margin-top:8px;letter-spacing:-.03em;white-space:nowrap}
+.rr0{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font-size:12px;line-height:1.35}
+.rr0>*:first-child{min-width:0}
+.rr0>*:last-child{white-space:nowrap;flex-shrink:0;font-weight:500}
 .rr0.act{cursor:pointer;width:100%;text-align:left}.rr0.act:hover{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.08)}
-.rpv{width:100%;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#07080B}
-.rpv canvas{width:100%;height:auto;display:block}
-.ta-in{width:100%;min-height:88px;padding:10px;border-radius:12px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);color:#fff;font-family:monospace;font-size:12px;resize:vertical;outline:none}
+.rpv{width:100%;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#07080B;display:flex;justify-content:center}
+.rpv canvas{width:auto;max-width:100%;max-height:260px;height:auto;display:block}
+.ta-in{width:100%;min-height:92px;padding:10px;border-radius:12px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);color:#fff;font-family:monospace;font-size:16px;resize:vertical;outline:none}
+.txt-lk{font-size:12px;color:var(--m);padding:6px 10px;border-radius:99px;display:inline-flex;align-items:center;gap:5px}
+.txt-lk:hover{color:#fff;background:rgba(255,255,255,.06)}
 
 /* PIN Overlay */
-.pov{position:fixed;inset:0;z-index:95;overflow-y:auto;background:radial-gradient(circle at 90% 88%,rgba(107,116,135,.26) 0%,rgba(56,62,77,.11) 34%,transparent 68%),radial-gradient(circle at 14% 12%,rgba(215,224,242,.12) 0%,transparent 50%),linear-gradient(180deg,#0B0D12 0%,#07080B 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:calc(env(safe-area-inset-top,12px) + 16px) 24px calc(env(safe-area-inset-bottom,12px) + 16px);transition:opacity .26s cubic-bezier(.22,1,.36,1),transform .32s cubic-bezier(.22,1,.36,1)}
+.pov{position:fixed;inset:0;z-index:95;overflow-y:auto;background:radial-gradient(circle at 90% 88%,rgba(107,116,135,.26) 0%,rgba(56,62,77,.11) 34%,transparent 68%),radial-gradient(circle at 14% 12%,rgba(215,224,242,.12) 0%,transparent 50%),linear-gradient(180deg,#0B0D12 0%,#07080B 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:calc(env(safe-area-inset-top,12px) + 14px) 24px calc(env(safe-area-inset-bottom,12px) + 14px);transition:opacity .26s cubic-bezier(.22,1,.36,1),transform .32s cubic-bezier(.22,1,.36,1)}
 .pov>*{flex-shrink:0}
 .pov.cl{opacity:0;transform:scale(1.03);pointer-events:none}
 .pds{display:flex;gap:14px}
@@ -421,8 +433,8 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 .pdt.f{background:#F5F5F7;border-color:#F5F5F7;transform:scale(1.12);box-shadow:0 0 12px rgba(255,255,255,.35)}
 @keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 .pds.err{animation:shk .3s ease}
-.ppd{display:grid;grid-template-columns:repeat(3,72px);gap:14px}
-.pk{width:72px;height:72px;border-radius:50%;background:linear-gradient(180deg,rgba(28,31,40,.65) 0%,rgba(15,17,23,.78) 100%);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 24px rgba(0,0,0,.34),0 1px 0 rgba(255,255,255,.10) inset;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);font-size:25px;font-weight:400;color:#F5F5F7;display:flex;align-items:center;justify-content:center}
+.ppd{display:grid;grid-template-columns:repeat(3,clamp(62px,18vw,72px));gap:12px}
+.pk{width:clamp(62px,18vw,72px);height:clamp(62px,18vw,72px);border-radius:50%;background:linear-gradient(180deg,rgba(28,31,40,.65) 0%,rgba(15,17,23,.78) 100%);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 24px rgba(0,0,0,.34),0 1px 0 rgba(255,255,255,.10) inset;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);font-size:24px;font-weight:400;color:#F5F5F7;display:flex;align-items:center;justify-content:center}
 .pk:active{background:rgba(255,255,255,.20);transform:scale(.93)}
 .pk.tr2{background:transparent;border:none;box-shadow:none;backdrop-filter:none;font-size:13px;color:var(--m)}
 
@@ -684,15 +696,16 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
         <button type="button" class="mcp sp" data-pat="22">2/2</button>
         <button type="button" class="mcp sp" data-pat="33">3/3</button>
         <button type="button" class="mcp sp" data-pat="13">1/3 (сутки)</button>
-        <button type="button" class="mcp sp" data-pat="prevw">Как прошлая нед.</button>
+        <button type="button" class="mcp sp" data-pat="prevw">Повтор недели</button>
       </div>
+      <div id="mf-hint" class="hi" style="font-size:11px;color:var(--m);margin-top:6px;line-height:1.35"></div>
     </div>
     <div>
       <div class="slb" style="margin-bottom:6px">Период заполнения</div>
       <div class="srw" id="mf-rng" style="grid-template-columns:repeat(3,1fr)">
         <button type="button" class="sbn sp ac" data-rng="today">До сегодня</button>
         <button type="button" class="sbn sp" data-rng="month">Весь месяц</button>
-        <button type="button" class="sbn sp" data-rng="from">С выбран. дня</button>
+        <button id="mf-r-from" type="button" class="sbn sp" data-rng="from">С выбранного</button>
       </div>
     </div>
     <label style="display:flex;align-items:center;gap:8px;font-size:12.5px;color:rgba(255,255,255,.84);padding:2px 2px;cursor:pointer">
@@ -710,7 +723,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
   <div class="md">
     <div class="mh"><h3 id="ul-h">История действий</h3><button type="button" class="ib fl sp" data-cl="m-undo"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
     <div style="font-size:11.5px;color:var(--m);line-height:1.4">Нажмите на любое действие, чтобы мгновенно откатить состояние до него (запас до 100 шагов).</div>
-    <div id="ul-list" style="display:flex;flex-direction:column;gap:6px;max-height:340px;overflow-y:auto"></div>
+    <div id="ul-list" style="display:flex;flex-direction:column;gap:6px"></div>
   </div>
 </div>
 
@@ -775,8 +788,8 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
     <label id="mp-iw" class="sbx fl"><span class="slb">Сумма аванса</span><input id="mp-i" type="text" inputmode="numeric" autocomplete="off" placeholder="0" class="sin tb"></label>
     <div id="mp-ch-w"><div class="slb" style="margin-bottom:6px">Быстро подставить аванс</div><div id="mp-ch" class="dchp"></div></div>
     <div class="br">
-      <button id="mp-ba" type="button" class="svb sec sp" style="padding:11px;font-size:12.5px">Отметить аванс</button>
-      <button id="mp-bf" type="button" class="svb gr sp" style="padding:11px;font-size:12.5px">Зарплата выдана ✓</button>
+      <button id="mp-ba" type="button" class="svb sec sp" style="padding:11px 8px;font-size:12px;white-space:nowrap">Отметить аванс</button>
+      <button id="mp-bf" type="button" class="svb gr sp" style="padding:11px 8px;font-size:12px;white-space:nowrap">Зарплата ✓</button>
     </div>
   </div>
 </div>
@@ -799,7 +812,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
       <div id="st-all-hint" class="fl hi" style="padding:10px 12px;font-size:11.5px;color:var(--m);line-height:1.4">Выберите конкретного сотрудника, чтобы настроить его имя, формат оплаты, ставку и график.</div>
 
       <div id="st-prof-box" style="display:flex;flex-direction:column;gap:10px">
-        <label id="st-nm-w" class="sbx fl hi"><span class="slb">Имя сотрудника</span><input id="in-nm" type="text" autocomplete="off" placeholder="Имя" class="sin"></label>
+        <label id="st-nm-w" class="sbx fl"><span id="st-nm-l" class="slb">Ваше имя (для отчётов)</span><input id="in-nm" type="text" autocomplete="off" placeholder="Необязательно" class="sin"></label>
 
         <button id="st-fmt-btn" type="button" class="sbx fl sp">
           <span class="slb">Формат оплаты</span>
@@ -874,11 +887,11 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
             </div>
           </div>
         </div>
-        <div id="st-rb-w" class="trww">
-          <div class="trw">
-            <div><div class="tt">Округлять доплаты ✦</div><div class="tsb">Вверх до 100 · напр. 476 → 500</div></div>
-            <button id="sw-rb" type="button" class="sw sp"><span class="swk"></span></button>
-          </div>
+      </div>
+      <div id="st-rb-w" class="ts fl">
+        <div class="trw">
+          <div><div class="tt">Округлять доплаты ✦</div><div class="tsb">Вверх до 100 · напр. 476 → 500</div></div>
+          <button id="sw-rb" type="button" class="sw sp"><span class="swk"></span></button>
         </div>
       </div>
     </div>
@@ -922,13 +935,14 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
 </div>
 
 <!-- 6. CUSTOM SNAPSHOT MODAL (SMENA4: compact + SMENA3:/SMENA2: compatible) -->
-<div id="m-snap" class="mw top">
+<div id="m-snap" class="mw top2">
   <div class="mb" data-cl="m-snap"></div>
   <div class="md">
     <div class="mh"><h3 id="sn-h">Код-снимок базы</h3><button type="button" class="ib fl sp" data-cl="m-snap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
     <div id="sn-desc" style="font-size:12px;color:var(--m);line-height:1.4">Вставьте сохранённый код (<code style="color:#fff">SMENA4:</code>, <code style="color:#fff">SMENA3:</code> или <code style="color:#fff">SMENA2:</code>), чтобы восстановить данные:</div>
     <textarea id="sn-in" class="ta-in" placeholder="SMENA4:..."></textarea>
     <button id="sn-ok" type="button" class="svb sp">Восстановить базу</button>
+    <button id="sn-file" type="button" class="svb sec sp" style="padding:10px;font-size:12px">Или выбрать файл бэкапа (.json)</button>
   </div>
 </div>
 
@@ -1029,15 +1043,17 @@ button{font-family:inherit;color:inherit;background:none;border:none;padding:0;c
       <h3 style="margin:0 0 4px;font-size:19px;font-weight:500">Выберите режим работы</h3>
       <div style="font-size:12px;color:var(--m);margin-bottom:12px">Позже всегда можно переключить в Настройках</div>
       <div style="display:flex;flex-direction:column;gap:9px">
-        <button id="ob-per" type="button" class="mc0 sp"><div class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div><div><div class="mt0">Личный</div><div class="md0">Свои смены, графики, отмена действий, аванс и экспорт</div></div></button>
-        <button id="ob-tm" type="button" class="mc0 sp"><div class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19.5c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14.3c2.5 0 4.5 1.6 4.5 4.2"/></svg></div><div><div class="mt0">Команда</div><div class="md0">Сотрудники с разными форматами, отделы, ФОТ, PNG и Excel</div></div></button>
+        <button id="ob-per" type="button" class="mc0 sp"><div class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div><div><div class="mt0">Личный</div><div class="md0">Учёт своих смен, переработок, авансов и прогноза дохода</div></div></button>
+        <button id="ob-tm" type="button" class="mc0 sp"><div class="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19.5c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14.3c2.5 0 4.5 1.6 4.5 4.2"/></svg></div><div><div class="mt0">Команда</div><div class="md0">Табель сотрудников, расчёт зарплат, отделы и готовые отчёты</div></div></button>
       </div>
+      <div style="margin-top:10px"><button id="ob-rest" type="button" class="txt-lk sp">Уже есть бэкап? Восстановить</button></div>
     </div>
     <div id="ob-s2" class="hi">
       <div class="ul" style="margin-bottom:4px">Шаг 2 из 2</div>
       <h3 style="margin:0 0 4px;font-size:19px;font-weight:500">Ваш формат оплаты</h3>
       <div style="font-size:12px;color:var(--m);margin-bottom:12px">Позже всегда можно изменить в Настройках → «Оплата»</div>
       <div id="ob-fmts" style="display:flex;flex-direction:column;gap:8px"></div>
+      <div style="margin-top:8px"><button id="ob-back" type="button" class="txt-lk sp">← Назад к выбору режима</button></div>
     </div>
   </div>
 </div>
@@ -1157,7 +1173,7 @@ const S={
   me:_newPr('me','Мой профиль'),tm:[],dp:[]
 };
 
-const _fr=n=>Math.round(n).toLocaleString('ru-RU')+' '+S.cur;
+const _fr=n=>Math.round(n).toLocaleString('ru-RU')+'\u00A0'+S.cur;
 const _rbn=v=>S.rb&&v>0?Math.ceil(v/100)*100:Math.round(v);
 const _ym=y=>S.rc[y]||_H[y]||_F;
 const _hol=(y,m,d)=>_ym(y)[`${_p(m+1)}-${_p(d)}`]||null;
@@ -1428,6 +1444,10 @@ $('u-undo').addEventListener('click',()=>doUndo(1));
 $('u-redo').addEventListener('click',doRedo);
 $('u-log').addEventListener('click',openUndoLog);
 document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    const ops=[...document.querySelectorAll('.mw.op')].filter(m=>m.id!=='m-ob');
+    if(ops.length){cl(ops[ops.length-1].id);return}
+  }
   const t=e.target;
   if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))return;
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){
@@ -1461,7 +1481,7 @@ function cl(id){$(id).classList.remove('op');slk()}
 document.querySelectorAll('[data-cl]').forEach(el=>el.addEventListener('click',()=>cl(el.dataset.cl)));
 
 function _setPv(v,silent=false){
-  S.pv=v;$('r0').classList.toggle('pv',v);$('be').classList.toggle('on',v);
+  S.pv=v;document.body.classList.toggle('pv',v);$('be').classList.toggle('on',v);
   if(!silent)toast(v?'Суммы скрыты':'Суммы показаны');
 }
 // Manual-only flip sensor (NO first-tap auto-request!)
@@ -1490,8 +1510,8 @@ function _fmtFinStr(){
 function _reqRate(){
   const pr=_cp();if(!pr)return false;
   if(_rates(pr,S.y,S.m).ok)return true;
-  toast(pr.fmt==='salary'?'Укажите оклад и часы смены в ⚙':'Укажите ставку и часы смены в ⚙','neg');
-  syncSettings();op('m-set');return false;
+  toast(pr.fmt==='salary'?'Укажите оклад и часы смены в Настройках':'Укажите ставку и часы смены в Настройках','neg');
+  setSettingsTab('pay');syncSettings();op('m-set');return false;
 }
 
 let _delId=null,_delT=null;
@@ -1515,6 +1535,24 @@ function openDelConfirm(title,rowsHtml,onConfirm){
 $('mdel-ok').addEventListener('click',()=>{
   const fn=_delAction;_delAction=null;cl('m-del');if(fn)fn();
 });
+function confirmDeleteDay(day){
+  const pr=_cp();if(!pr)return;
+  const k=_dk(S.y,S.m,day),c=_dayCalc(pr,S.y,S.m,day);
+  if(!c.has)return;
+  const sd0=new Date(S.y,S.m,day);
+  const det=pr.fmt==='piece'?`Сдельных работ: ${c.pwCnt}`:`${+c.h.toFixed(1)} ч${c.pwCnt?` + ${c.pwCnt} сдел.`:''}`;
+  openDelConfirm(
+    'Вы точно хотите удалить смену?',
+    `<div class="srow"><span class="tm">Дата</span><b>${day} ${MG[S.m]}, ${DS[sd0.getDay()]}</b></div><div class="srow"><span class="tm">Записано</span><span>${det}</span></div><div class="srow big"><span>Сумма дня</span><span class="tr mn0">−${_fr(c.tot)}</span></div>`,
+    ()=>{
+      pushUndo(`Удалена смена ${day} ${MS[S.m]}`);
+      if(pr.fmt!=='piece')delete pr.sh[k];
+      if(pr.fmt==='piece'||pr.fmt==='mix')delete pr.pw[k];
+      if(pr.lk)delete pr.lk[k];
+      save();render();toast(`Смена удалена · −${_fr(c.tot)}`,'neg',true);
+    }
+  );
+}
 
 // ==================== MULTI-SELECT BULK CLEAR MODE ====================
 let selMode=false,selDays=new Set();
@@ -1587,10 +1625,15 @@ function _calcFillDays(pr){
 function syncFillPreview(){
   const pr=_cp();if(!pr)return;
   const days=_calcFillDays(pr),sum=days.reduce((a,x)=>a+x.pay,0),ml=_isMonthLocked(pr,S.y,S.m),box=$('mf-prev');
+  const cyc=mfPat==='22'||mfPat==='33'||mfPat==='13';
+  const hEl=$('mf-hint');
+  hEl.classList.toggle('hi',!cyc);
+  if(cyc)hEl.textContent=`Отсчёт цикла идёт от выбранного дня (${S.d} ${MG[S.m]})`;
   if(ml){box.innerHTML=`<div class="tr" style="font-size:12px">Месяц закрыт выплатой — сначала откройте замок в карточке дня.</div>`;$('mf-go').classList.add('dis');return}
   $('mf-go').classList.toggle('dis',days.length===0);
+  const shHrs=days.length?_sh(days[0].shift):(pr.hrs||10);
   box.innerHTML=days.length
-    ?`<div class="srow"><span class="tm">Будет добавлено</span><b>${days.length} ${_pl(days.length,'смена','смены','смен')}</b></div><div class="srow"><span class="tm">Ориентир начисления</span><span class="tg mn0">+${_fr(sum)}</span></div>`
+    ?`<div class="srow"><span class="tm">Будет добавлено</span><b>${days.length} ${_pl(days.length,'смена','смены','смен')} · по ${+shHrs.toFixed(1)} ч</b></div><div class="srow"><span class="tm">Ориентир начисления</span><span class="tg mn0">+${_fr(sum)}</span></div>`
     :`<div class="tm" style="font-size:12px">${mfPat==='prevw'?'На прошлой неделе не найдено смен для копирования.':'Все подходящие дни уже заполнены или защищены замком.'}</div>`;
 }
 $('btn-fill').addEventListener('click',()=>{
@@ -1599,6 +1642,7 @@ $('btn-fill').addEventListener('click',()=>{
   exitSelectMode(false);
   const nw=new Date();
   mfRng=(S.y===nw.getFullYear()&&S.m===nw.getMonth())?'today':'month';
+  $('mf-r-from').textContent=`С ${S.d} ${MS[S.m]}`;
   document.querySelectorAll('[data-rng]').forEach(x=>x.classList.toggle('ac',x.dataset.rng===mfRng));
   syncFillPreview();op('m-fill');
 });
@@ -1703,7 +1747,7 @@ function render(am=false){
   // SINGLE PROFILE
   const st=_monthCalc(pr,S.y,S.m),at=_allTime(pr),pm=_gpm(pr,S.y,S.m),pd=_payDates(pr),bnv=_rbn(st.bn),td=_dm(S.y,S.m);
   if(S.d>td)S.d=td;
-  $('cm').textContent=st.r.mn?`${st.r.wd} смен · вручную`:(pr.sch==='flex'?`Гибкий · ${st.r.wd} дн.`:(pr.rf?`Праздники · ${st.r.wd} дн.`:`${st.r.wd} будн. дн.`));
+  $('cm').textContent=st.r.mn?`Норма ${st.r.wd} ${_pl(st.r.wd,'смена','смены','смен')}`:(pr.sch==='flex'?'Гибкий график':(pr.rf?`Праздники · ${st.r.wd} дн.`:`${st.r.wd} раб. дн.`));
   $('hl').textContent=isT?`${pr.name} · факт`:'Заработано факт';
   $('ha').textContent=_fr(st.f);
   $('sk').classList.toggle('hi',!(st.bn>50));
@@ -1715,19 +1759,19 @@ function render(am=false){
     $('k2l').textContent='Работ';$('k2v').textContent=st.pwCnt;$('k2v').classList.remove('mn0');
     $('k3l').textContent='Дней';$('k3v').textContent=st.sc;$('k3v').className='kv tb';
   }else if(pr.fmt==='mix'){
-    $('fl0').textContent='Часы:';$('fv').textContent=st.r.ok?_fr(st.hrTot):'Укажите ставку в ⚙';$('fv').classList.add('mn0');
+    $('fl0').textContent='Часы:';$('fv').textContent=st.r.ok?_fr(st.hrTot):'Укажите ставку в Настройках';$('fv').classList.add('mn0');
     $('ec').textContent=`Сделка: +${_fr(st.pwTot)}`;$('ec').className='tg mn0';
     $('k1l').textContent='Час';$('k1v').textContent=st.r.ok?_fr(st.r.hr):'—';$('k1v').classList.add('mn0');
     $('k2l').textContent='Часов';$('k2v').textContent=`${+st.th.toFixed(1)} ч`;$('k2v').classList.remove('mn0');
     $('k3l').textContent='Работ';$('k3v').textContent=st.pwCnt;$('k3v').className='kv tb tg';
   }else if(pr.fmt==='hourly'){
-    $('fl0').textContent='Прогноз:';$('fv').textContent=st.r.ok?_fr(st.fc):'Укажите ставку в ⚙';$('fv').classList.add('mn0');
+    $('fl0').textContent='Прогноз:';$('fv').textContent=st.r.ok?_fr(st.fc):'Укажите ставку в Настройках';$('fv').classList.add('mn0');
     $('ec').textContent=`${+st.th.toFixed(1)} ч всего`;$('ec').className='tg';
     $('k1l').textContent='Час';$('k1v').textContent=st.r.ok?_fr(st.r.hr):'—';$('k1v').classList.add('mn0');
     $('k2l').textContent='Смена';$('k2v').textContent=st.r.ok?_fr(st.r.dy):'—';$('k2v').classList.add('mn0');
     $('k3l').textContent='Сверху';$('k3v').textContent=st.r.ok?`${st.ot>0?'+':''}${+st.ot.toFixed(1)} ч`:'—';$('k3v').className='kv tb '+(st.ot>0?'tg':'tm');
   }else{
-    $('fl0').textContent='Прогноз:';$('fv').textContent=st.r.ok?_fr(st.fc):'Укажите оклад в ⚙';$('fv').classList.add('mn0');
+    $('fl0').textContent='Прогноз:';$('fv').textContent=st.r.ok?_fr(st.fc):'Укажите оклад в Настройках';$('fv').classList.add('mn0');
     $('ec').textContent=st.r.ok?`${st.ot>0?'+':''}${_fr(st.ot*st.r.hr)}`:'—';$('ec').className='mn0 '+(st.ot>0?'tg':st.ot<0?'tr':'tm');
     $('k1l').textContent='День';$('k1v').textContent=st.r.ok?_fr(st.r.dy):'—';$('k1v').classList.add('mn0');
     $('k2l').textContent='Час';$('k2v').textContent=st.r.ok?_fr(st.r.hr):'—';$('k2v').classList.add('mn0');
@@ -1753,7 +1797,7 @@ function render(am=false){
     }else{
       $('pst').textContent='Выплаты за месяц';
       $('pss').textContent=`${aStr} · зарплата ${fStr}`;
-      $('psr').innerHTML=`<span class="tm" style="font-weight:400">Отметить</span><span style="opacity:.45">›</span>`;
+      $('psr').innerHTML=st.sc>0?`<span class="tm" style="font-weight:400">Отметить</span><span style="opacity:.45">›</span>`:`<span class="tm" style="font-weight:400">Нет смен</span>`;
     }
   }
 
@@ -1811,19 +1855,7 @@ function render(am=false){
         if(c.has){
           if(navigator.vibrate)navigator.vibrate(14);
           render();
-          const sd0=new Date(S.y,S.m,i);
-          const det=pr.fmt==='piece'?`Сдельных работ: ${c.pwCnt}`:`${+c.h.toFixed(1)} ч${c.pwCnt?` + ${c.pwCnt} сдел.`:''}`;
-          openDelConfirm(
-            'Вы точно хотите удалить смену?',
-            `<div class="srow"><span class="tm">Дата</span><b>${i} ${MG[S.m]}, ${DS[sd0.getDay()]}</b></div><div class="srow"><span class="tm">Записано</span><span>${det}</span></div><div class="srow big"><span>Сумма дня</span><span class="tr mn0">−${_fr(c.tot)}</span></div>`,
-            ()=>{
-              pushUndo(`Удалена смена ${i} ${MS[S.m]}`);
-              if(pr.fmt!=='piece')delete pr.sh[k];
-              if(pr.fmt==='piece'||pr.fmt==='mix')delete pr.pw[k];
-              if(pr.lk)delete pr.lk[k];
-              save();render();toast(`Смена удалена · −${_fr(c.tot)}`,'neg',true);
-            }
-          );
+          confirmDeleteDay(i);
         }else if(pr.fmt!=='piece'){
           if(!_reqRate())return;
           const rr=_rates(pr,S.y,S.m);
@@ -1867,7 +1899,7 @@ function render(am=false){
 
   $('dm').textContent=pr.fmt==='piece'?(dc.pwCnt?`Выполнено работ: ${dc.pwCnt}`:'Выберите выполненные работы ниже')
     :(dc.s?(dc.off?'Выходной · доп. смена':dc.ot>0?`Переработка +${+dc.ot.toFixed(1)} ч`:dc.ot<0?`Меньше нормы на ${Math.abs(+dc.ot.toFixed(1))} ч`:'Смена по норме')+(dc.pwCnt?` + ${dc.pwCnt} сдел.`:'')
-    :(dc.off?'Выходной · можно добавить смену':st.r.ok?'Смена не отмечена':'Откройте ⚙ чтобы задать ставку и смену'));
+    :(dc.off?'Выходной · можно добавить смену':st.r.ok?'Смена не отмечена':'Откройте Настройки, чтобы задать ставку'));
   $('dm').className='dmt '+(dc.tot>0?(dc.ot<0&&!dc.pwCnt?'ta':'tg'):dc.off?'tr':'');
   if(hn&&pr.sch==='52'){$('hb').classList.remove('hi');$('ht').textContent=hn;$('hs').textContent=pr.rf?'Официальный праздничный выходной':'Праздничная дата · учтена как рабочий день'}
   else $('hb').classList.add('hi');
@@ -1878,15 +1910,17 @@ function render(am=false){
   $('dc-pw').classList.toggle('pw-sep',showTime&&showPw);
 
   if(showTime){
+    const defE=_fm(_pm(pr.ds)+nh*60);
+    const isExactStd=Boolean(dc.s&&st.r.ok&&dc.s.s===pr.ds&&dc.s.e===defE);
     if(dc.s){
       $('st').value=dc.s.s;$('et').value=dc.s.e;$('db').textContent=`Итого ${+dc.h.toFixed(1)} ч`;
-      $('sl').textContent=st.r.ok?`Сбросить к норме · ${nh} ч`:'Укажите ставку и смену';
-      $('sp').textContent=st.r.ok?_fr(st.r.dy):'⚙';$('sb').className='cta lg sp';
+      $('sl').textContent=!st.r.ok?'Укажите ставку в Настройках':isExactStd?`Смена по норме · ${nh} ч`:`Сбросить к норме · ${nh} ч`;
+      $('sp').textContent=st.r.ok?_fr(st.r.dy):'→';$('sb').className=isExactStd?'cta ok-st':'cta lg sp';
     }else{
-      $('st').value=pr.ds;$('et').value=_fm(_pm(pr.ds)+nh*60);
+      $('st').value=pr.ds;$('et').value=defE;
       $('db').textContent=pr.hrs?`Норма ${pr.hrs} ч`:'Норма не задана';
       $('sl').textContent=!st.r.ok?'Настроить оплату и смену':dc.off?`Смена в выходной · ${nh} ч`:`Стандартная смена · ${nh} ч`;
-      $('sp').textContent=st.r.ok?_fr(st.r.dy):'⚙';$('sb').className='cta sp';
+      $('sp').textContent=st.r.ok?_fr(st.r.dy):'→';$('sb').className='cta sp';
     }
   }
 
@@ -1898,7 +1932,7 @@ function render(am=false){
     }else{
       dc.jobs.forEach((j,idx)=>{
         const r=document.createElement('div');r.className='pw-row';
-        r.innerHTML=`<div class="pw-top"><div class="pw-nm">${_esc(j.name)}</div><div class="pw-sum tb mn0">${_fr(j.price*j.qty)}</div></div><div class="pw-bot"><div class="pw-sub tb">${_fr(j.price)} / ${_esc(j.unit)}</div><div class="pw-st"><button type="button" class="st-btn sp" data-act="m">−</button><input type="text" inputmode="decimal" value="${j.qty}" class="st-qty tb"><button type="button" class="st-btn sp" data-act="p">+</button></div></div>`;
+        r.innerHTML=`<div class="pw-top"><div class="pw-nm">${_esc(j.name)}</div><div class="pw-sum tb mn0">${_fr(j.price*j.qty)}</div></div><div class="pw-bot"><div class="pw-sub tb"><span class="mn0">${_fr(j.price)}</span> / ${_esc(j.unit)}</div><div class="pw-st"><button type="button" class="st-btn sp" data-act="m">−</button><input type="text" inputmode="decimal" value="${j.qty}" class="st-qty tb"><button type="button" class="st-btn sp" data-act="p">+</button></div></div>`;
         r.querySelector('input').addEventListener('change',e=>{
           const v=_pn(e.target.value);
           pushUndo(`Сдельная: ${j.name} (${S.d} ${MS[S.m]})`);
@@ -1923,7 +1957,7 @@ function render(am=false){
     const ch=$('pw-chips');ch.innerHTML='';
     S.catalog.forEach(cat=>{
       const b=document.createElement('button');b.type='button';b.className='pchip sp';
-      b.innerHTML=`<span>+ ${_esc(cat.name)}</span><span class="tm tb">${cat.price.toLocaleString('ru-RU')}</span>`;
+      b.innerHTML=`<span>+ ${_esc(cat.name)}</span><span class="tm tb mn0">${cat.price.toLocaleString('ru-RU')}</span>`;
       b.addEventListener('click',()=>{
         const k=_dk(S.y,S.m,S.d);
         pushUndo(`+ ${cat.name} (${S.d} ${MS[S.m]})`);
@@ -1989,17 +2023,23 @@ function runSplash(cb){
 
 // Onboarding
 $('ob-per').addEventListener('click',()=>{
-  S.md='personal';$('ob-s1').classList.add('hi');$('ob-s2').classList.remove('hi');
+  $('ob-s1').classList.add('hi');$('ob-s2').classList.remove('hi');
   const bx=$('ob-fmts');bx.innerHTML='';
   FMTS.forEach(f=>{
     const b=document.createElement('button');b.type='button';b.className='mc0 sp'+(S.me.fmt===f.id?' ac':'');
     b.innerHTML=`<div><div class="mt0">${f.name}</div><div class="md0">${f.desc}</div></div>`;
     b.addEventListener('click',()=>{
-      S.me.fmt=f.id;save();cl('m-ob');render();
-      if(!_rates(S.me,S.y,S.m).ok){syncSettings();op('m-set')}
+      S.md='personal';S.me.fmt=f.id;save();cl('m-ob');render();
+      if(!_rates(S.me,S.y,S.m).ok){setSettingsTab('pay');syncSettings();op('m-set')}
     });
     bx.appendChild(b);
   });
+});
+$('ob-back').addEventListener('click',()=>{$('ob-s2').classList.add('hi');$('ob-s1').classList.remove('hi')});
+$('ob-rest').addEventListener('click',()=>{
+  snapMode='paste';$('sn-h').textContent='Восстановить из бэкапа';
+  $('sn-desc').innerHTML='Вставьте код-снимок (<code style="color:#fff">SMENA4:</code>, <code style="color:#fff">SMENA3:</code> или <code style="color:#fff">SMENA2:</code>) или выберите файл JSON:';
+  $('sn-in').value='';$('sn-ok').textContent='Восстановить базу';$('sn-file').classList.remove('hi');op('m-snap');
 });
 $('ob-tm').addEventListener('click',()=>{
   S.md='team';S.ae='ALL';save();cl('m-ob');render();
@@ -2033,9 +2073,11 @@ $('st-fmt-btn').addEventListener('click',openFmtPicker);
 $('sb').addEventListener('click',()=>{
   const pr=_cp();if(!pr||_lockInfo(pr,S.y,S.m,S.d).locked)return;
   if(!_reqRate())return;
-  const k=_dk(S.y,S.m,S.d),op0=_dayCalc(pr,S.y,S.m,S.d).tot,rr=_rates(pr,S.y,S.m);
+  const k=_dk(S.y,S.m,S.d),rr=_rates(pr,S.y,S.m),defE=_fm(_pm(pr.ds)+rr.hrs*60);
+  if(pr.sh[k]&&pr.sh[k].s===pr.ds&&pr.sh[k].e===defE)return;
+  const op0=_dayCalc(pr,S.y,S.m,S.d).tot;
   pushUndo(`Смена ${S.d} ${MS[S.m]} · ${rr.hrs} ч`);
-  pr.sh[k]={s:pr.ds,e:_fm(_pm(pr.ds)+rr.hrs*60)};
+  pr.sh[k]={s:pr.ds,e:defE};
   const df=_dayCalc(pr,S.y,S.m,S.d).tot-op0;
   save();render();toast(Math.abs(df)<1?`По норме · ${rr.hrs} ч`:(df>0?`+${_fr(df)}`:`−${_fr(Math.abs(df))}`),df>=0?'pos':'neg',true);
 });
@@ -2063,12 +2105,7 @@ function tc(){
 $('st').addEventListener('change',tc);$('et').addEventListener('change',tc);
 $('cs').addEventListener('click',()=>{
   const pr=_cp();if(!pr||_lockInfo(pr,S.y,S.m,S.d).locked)return;
-  const k=_dk(S.y,S.m,S.d),op0=_dayCalc(pr,S.y,S.m,S.d).tot;
-  pushUndo(`Удалена смена ${S.d} ${MS[S.m]}`);
-  if(pr.fmt!=='piece')delete pr.sh[k];
-  if(pr.fmt==='piece'||pr.fmt==='mix')delete pr.pw[k];
-  if(pr.lk)delete pr.lk[k];
-  save();render();toast(op0>0?`Очищено · −${_fr(op0)}`:'День очищен','neg',true);
+  confirmDeleteDay(S.d);
 });
 
 // Piecework Job Modal
@@ -2211,8 +2248,8 @@ function syncPay(){
   $('mp-warn').classList.toggle('hi',!noSh);
   $('mp-iw').classList.toggle('hi',noSh);
   $('mp-ch-w').classList.toggle('hi',noSh);
-  $('mp-ba').textContent=pm.ap&&(noSh||adv===pm.a)?'Снять аванс':'Отметить аванс ✓';
-  $('mp-bf').textContent=pm.fp?'Снять статус':'Зарплата выдана ✓';
+  $('mp-ba').textContent=pm.ap&&(noSh||adv===pm.a)?'Снять аванс':'Отметить аванс';
+  $('mp-bf').textContent=pm.fp?'Снять статус':'Зарплата ✓';
   $('mp-ba').classList.toggle('dis',noSh&&!pm.ap);
   $('mp-bf').classList.toggle('dis',noSh&&!pm.fp);
 }
@@ -2231,7 +2268,7 @@ function openPaySheet(pr){
     presets.push(['Сбросить',0]);
     presets.forEach(([l,v])=>{
       const b=document.createElement('button');b.type='button';b.className='mcp sp';
-      b.textContent=v>0?`${l} (${v.toLocaleString('ru-RU')} ${S.cur})`:l;
+      b.innerHTML=v>0?`${_esc(l)} (<span class="mn0">${_fr(v)}</span>)`:_esc(l);
       b.addEventListener('click',()=>{$('mp-i').value=v||'';syncPay()});ch.appendChild(b);
     });
   }
@@ -2310,6 +2347,10 @@ $('pk-adv').addEventListener('click',()=>openDatePicker('adv'));
 $('pk-fin').addEventListener('click',()=>openDatePicker('fin'));
 
 // 3-Tab Settings
+function setSettingsTab(tab){
+  document.querySelectorAll('[data-st]').forEach(x=>x.classList.toggle('ac',x.dataset.st===tab));
+  ['pay','out','app'].forEach(t=>$('st-'+t).classList.toggle('hi',t!==tab));
+}
 function syncSettings(){
   const isT=S.md==='team',isA=isT&&(S.ae==='ALL'||!S.tm.length),pr=_cp();
   $('st-h').textContent=isT?(isA?'Настройки · Команда':`Настройки · ${pr.name}`):'Настройки';
@@ -2318,12 +2359,14 @@ function syncSettings(){
   if(pr){
     const k=_mk(S.y,S.m),ac=_aw(S.y,S.m,pr.rf);
     const curSal=(pr.sm&&pr.sm[k])||pr.sal||'';
-    $('st-nm-w').classList.toggle('hi',!isT);$('in-nm').value=pr.name;
+    $('st-nm-l').textContent=isT?'Имя сотрудника':'Ваше имя (для отчётов)';
+    $('in-nm').placeholder=isT?'Имя':'Необязательно';
+    $('in-nm').value=(!isT&&pr.name==='Мой профиль')?'':pr.name;
     $('st-fmt-v').textContent=FMTS.find(f=>f.id===pr.fmt).name;
     $('st-f-sal').classList.toggle('hi',pr.fmt!=='salary');
     $('st-f-hr').classList.toggle('hi',!(pr.fmt==='hourly'||pr.fmt==='mix'));
-    $('in-sal').value=curSal;$('in-hrs').value=pr.hrs||'';$('in-wd').value=pr.md[k]||'';$('in-wd').placeholder=`Авто (${ac})`;$('in-ds').value=pr.ds||'08:00';
-    $('in-hr').value=pr.hrRate||'';$('in-hr-h').value=pr.hrs||'';$('in-wd2').value=pr.md[k]||'';$('in-wd2').placeholder=`Авто (${ac})`;$('in-ds2').value=pr.ds||'08:00';
+    $('in-sal').value=curSal;$('in-hrs').value=pr.hrs||'';$('in-wd').value=pr.md[k]||'';$('in-wd').placeholder=pr.sch==='flex'?'Напр. 15':`Авто (${ac})`;$('in-ds').value=pr.ds||'08:00';
+    $('in-hr').value=pr.hrRate||'';$('in-hr-h').value=pr.hrs||'';$('in-wd2').value=pr.md[k]||'';$('in-wd2').placeholder=pr.sch==='flex'?'Напр. 15':`Авто (${ac})`;$('in-ds2').value=pr.ds||'08:00';
     $('sc-52').classList.toggle('ac',pr.sch==='52');$('sc-fl').classList.toggle('ac',pr.sch==='flex');
     $('st-hol-box').classList.toggle('hi',pr.sch==='flex');$('sw-rf').classList.toggle('on',pr.rf);
     $('rh').textContent=pr.rf?`Вкл · с праздниками (${ac} дн.)`:`Выкл · все будни 5/2 (${ac} дн.)`;
@@ -2333,9 +2376,10 @@ function syncSettings(){
       clist.innerHTML=`<div style="font-size:11.5px;color:var(--m);padding:4px 2px">Пока пусто. Нажмите «+ Добавить», чтобы задать виды работ и расценки.</div>`;
     }else S.catalog.forEach((j,idx)=>{
       const r=document.createElement('div');r.className='rr0';
-      r.innerHTML=`<button type="button" style="flex:1;text-align:left;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${_esc(j.name)} <span class="tm">(${_esc(j.unit)})</span></button><div style="display:flex;align-items:center;gap:8px;flex-shrink:0"><span class="tb">${_fr(j.price)}</span><button type="button" class="tb2 dlj" style="width:22px;height:22px">×</button></div>`;
+      r.innerHTML=`<button type="button" style="flex:1;text-align:left;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${_esc(j.name)} <span class="tm">(${_esc(j.unit)})</span></button><div style="display:flex;align-items:center;gap:8px;flex-shrink:0"><span class="tb mn0">${_fr(j.price)}</span><button type="button" class="tb2 fl sp dlj" aria-label="Удалить"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>`;
       r.querySelector('button:first-child').addEventListener('click',()=>openJobModal('edit',idx));
-      r.querySelector('.dlj').addEventListener('click',()=>{pushUndo(`Удалена работа: ${j.name}`);S.catalog.splice(idx,1);save();syncSettings();render();toast('Удалено из справочника','neg',true)});
+      const dlj=r.querySelector('.dlj');
+      dlj.addEventListener('click',()=>armDel('j_'+j.id,dlj,()=>{pushUndo(`Удалена работа: ${j.name}`);S.catalog.splice(idx,1);save();syncSettings();render();toast('Удалено из справочника','neg',true)}));
       clist.appendChild(r);
     });
   }
@@ -2361,7 +2405,8 @@ function saveSettings(withUndo=true){
   const pr=_cp();if(!pr)return;
   if(withUndo)pushUndo('Настройки оплаты');
   const k=_mk(S.y,S.m);
-  if(S.md==='team'){const nn=$('in-nm').value.trim();if(nn)pr.name=nn}
+  const nn=$('in-nm').value.trim();
+  if(S.md==='team'){if(nn)pr.name=nn}else{pr.name=nn||'Мой профиль'}
   if(pr.fmt==='salary'){
     const sv=_pn($('in-sal').value),hv=_pn($('in-hrs').value),wv=_pn($('in-wd').value);
     if(sv>=100){pr.sal=sv;if(!pr.sm)pr.sm={};pr.sm[k]=sv}
@@ -2378,14 +2423,15 @@ function saveSettings(withUndo=true){
   save();render();
 }
 ['in-nm','in-sal','in-hrs','in-wd','in-ds','in-hr','in-hr-h','in-wd2','in-ds2'].forEach(id=>$(id).addEventListener('change',()=>saveSettings(true)));
-$('ra').addEventListener('click',()=>{$('in-wd').value='';saveSettings(true);syncSettings()});
-$('ra2').addEventListener('click',()=>{$('in-wd2').value='';saveSettings(true);syncSettings()});
-$('b3').addEventListener('click',()=>{syncSettings();op('m-set')});
+$('ra').addEventListener('click',()=>{if(!$('in-wd').value)return;$('in-wd').value='';saveSettings(true);syncSettings()});
+$('ra2').addEventListener('click',()=>{if(!$('in-wd2').value)return;$('in-wd2').value='';saveSettings(true);syncSettings()});
+$('b3').addEventListener('click',()=>{
+  const isA=S.md==='team'&&(S.ae==='ALL'||!S.tm.length);
+  setSettingsTab(isA?'out':'pay');
+  syncSettings();op('m-set');
+});
 $('st-ok').addEventListener('click',()=>{saveSettings(false);cl('m-set');toast('Сохранено')});
-document.querySelectorAll('[data-st]').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('[data-st]').forEach(x=>x.classList.toggle('ac',x===b));
-  ['pay','out','app'].forEach(t=>$('st-'+t).classList.toggle('hi',t!==b.dataset.st));
-}));
+document.querySelectorAll('[data-st]').forEach(b=>b.addEventListener('click',()=>setSettingsTab(b.dataset.st)));
 $('sc-52').addEventListener('click',()=>{const p=_cp();if(p&&p.sch!=='52'){pushUndo('График → 5/2');p.sch='52';save();syncSettings();render()}});
 $('sc-fl').addEventListener('click',()=>{const p=_cp();if(p&&p.sch!=='flex'){pushUndo('График → Гибкий');p.sch='flex';save();syncSettings();render()}});
 $('sw-rf').addEventListener('click',()=>{const p=_cp();if(p){pushUndo('Праздничный календарь');p.rf=!p.rf;save();syncSettings();render()}});
@@ -2556,15 +2602,16 @@ $('btn-cp-snap').addEventListener('click',async()=>{
   catch(_){
     snapMode='copy';$('sn-h').textContent=`Ваш код-снимок (${code.length} симв.)`;
     $('sn-desc').textContent='Скопируйте этот короткий код вручную и сохраните в заметках:';
-    $('sn-in').value=code;$('sn-ok').textContent='Готово';op('m-snap');
+    $('sn-in').value=code;$('sn-ok').textContent='Готово';$('sn-file').classList.add('hi');op('m-snap');
     setTimeout(()=>{$('sn-in').focus();$('sn-in').select()},80);
   }
 });
 $('btn-ps-snap').addEventListener('click',()=>{
   snapMode='paste';$('sn-h').textContent='Вставить код-снимок';
   $('sn-desc').innerHTML='Вставьте сохранённый код (<code style="color:#fff">SMENA4:</code>, <code style="color:#fff">SMENA3:</code> или <code style="color:#fff">SMENA2:</code>), чтобы восстановить данные:';
-  $('sn-in').value='';$('sn-ok').textContent='Восстановить базу';op('m-snap');
+  $('sn-in').value='';$('sn-ok').textContent='Восстановить базу';$('sn-file').classList.remove('hi');op('m-snap');
 });
+$('sn-file').addEventListener('click',()=>$('in-json-file').click());
 $('sn-ok').addEventListener('click',async()=>{
   if(snapMode==='copy'){cl('m-snap');return}
   const rw=$('sn-in').value.trim();
@@ -2572,7 +2619,7 @@ $('sn-ok').addEventListener('click',async()=>{
   try{
     const obj=await _readSnap(rw);
     pushUndo('Восстановление из снимка');
-    _applyState(obj);save();_bindFlip();cl('m-snap');syncSettings();render();toast('База восстановлена','pos',true);
+    _applyState(obj);save();_bindFlip();cl('m-snap');cl('m-ob');syncSettings();render();toast('База восстановлена','pos',true);
   }catch(_){toast('Ошибка чтения кода-снимка','neg')}
 });
 $('btn-ex-json').addEventListener('click',async()=>{
@@ -2592,7 +2639,7 @@ $('in-json-file').addEventListener('change',e=>{
       const d=JSON.parse(fr.result);
       pushUndo('Загрузка бэкапа JSON');
       if(d.v>=4||d.me||d.tm)_applyState(d);else _migV1(d);
-      save();_bindFlip();cl('m-set');render();toast('Данные восстановлены','pos',true);
+      save();_bindFlip();cl('m-snap');cl('m-ob');cl('m-set');render();toast('Данные восстановлены','pos',true);
     }catch(_){toast('Неверный файл бэкапа','neg')}
   };
   fr.readAsText(f);e.target.value='';
@@ -2633,19 +2680,19 @@ $('sk').addEventListener('click',()=>{
   const isT=S.md==='team',st=_monthCalc(pr,S.y,S.m),bnv=_rbn(st.bn),raw=Math.round(st.bn);
   $('rc-t').textContent=isT?'Рекомендация Смены':'Доплата за переработки';
   $('rc-msg').innerHTML=isT
-    ?`<b>${_esc(pr.name)}</b> отлично выложился(лась) в этом месяце — переработка составила <b>+${+st.ot.toFixed(1)} ч</b> сверх графика. Вот ориентир справедливой доплаты сверху:`
-    :`Вы отлично потрудились в этом месяце — сверх графика вышло <b>+${+st.ot.toFixed(1)} ч</b>. Вот ориентир повышенной доплаты сверх базовой ставки:`;
+    ?`<b>${_esc(pr.name)}</b> отлично выложился(лась) в этом месяце — сверх графика <b>+${+st.ot.toFixed(1)} ч</b>. Ориентир справедливой премии сверху:`
+    :`Отличный месяц — сверх графика вышло <b>+${+st.ot.toFixed(1)} ч</b>. Ориентир повышенной доплаты сверх базовой ставки:`;
   $('rc-sum').textContent=`+${_fr(bnv)}`;
-  $('rc-note').textContent=S.rb&&bnv!==raw
-    ?`округлено до 100 вверх · точный расчёт ${_fr(raw)}`
+  $('rc-note').innerHTML=S.rb&&bnv!==raw
+    ?`округлено до 100 вверх · точный расчёт <span class="mn0">${_fr(raw)}</span>`
     :(isT?'ориентир справедливой премии сверху к базе':'ориентир повышенной доплаты сверху к базовой ставке');
   $('rc-foot').textContent=isT
-    ?'Базовая ставка за все часы уже учтена в Факте. Это просто дружелюбный ориентир премии сверху — итоговый размер поощрения всегда на ваше усмотрение.'
-    :'Базовая ставка за все отработанные часы уже учтена в Факте. Здесь показана повышенная доплата сверху: первые 2 ч переработки +50% (×1.5), последующие +100% (×2), выход в выходной день до ×2.';
+    ?'Базовая ставка за все часы уже входит в «Факт». Это ориентир премии сверху — итоговая сумма всегда на ваше усмотрение.'
+    :'Базовая ставка за все часы уже входит в «Факт». Расчёт доплаты сверху: первые 2 ч переработки за смену ×1.5, далее и выходные ×2.';
   const rws=[];
-  if(st.h15>0)rws.push(`<div class="rr0"><span>Первые 2 ч переработки (${+st.h15.toFixed(1)} ч · +50% сверху)</span><span class="tb mn0">+${_fr(st.h15*.5*st.r.hr)}</span></div>`);
-  if(st.h20>0)rws.push(`<div class="rr0"><span>Свыше 2 ч переработки (${+st.h20.toFixed(1)} ч · +100% сверху)</span><span class="tb mn0">+${_fr(st.h20*st.r.hr)}</span></div>`);
-  if(st.hwk>0)rws.push(`<div class="rr0"><span>Выходной день (${+st.hwk.toFixed(1)} ч · доплата до ×2)</span><span class="tb mn0">+${_fr(st.hwk*st.r.hr)}</span></div>`);
+  if(st.h15>0)rws.push(`<div class="rr0"><span>Переработка ×1.5 (${+st.h15.toFixed(1)} ч · +50%)</span><span class="tb mn0">+${_fr(st.h15*.5*st.r.hr)}</span></div>`);
+  if(st.h20>0)rws.push(`<div class="rr0"><span>Переработка ×2 (${+st.h20.toFixed(1)} ч · +100%)</span><span class="tb mn0">+${_fr(st.h20*st.r.hr)}</span></div>`);
+  if(st.hwk>0)rws.push(`<div class="rr0"><span>Выходные ×2 (${+st.hwk.toFixed(1)} ч)</span><span class="tb mn0">+${_fr(st.hwk*st.r.hr)}</span></div>`);
   $('rc-rows').innerHTML=rws.join('');op('m-rec');
 });
 
@@ -2696,12 +2743,13 @@ function drawRep(){
   if(isA){
     title=dp?`${dp.name} (${ms.length} чел.)`:`Команда (${ms.length} чел.)`;
     const sc=ms.reduce((a,e)=>a+_monthCalc(e,S.y,S.m).sc,0),th=ms.reduce((a,e)=>a+_monthCalc(e,S.y,S.m).th,0),pw=ms.reduce((a,e)=>a+_monthCalc(e,S.y,S.m).pwCnt,0);
-    sub=bv>0?`Начислено ${_fr(_rm==='fact'?_rfb:_rpb)} + премия ${_fr(bv)}`:`Начислено ФОТ: ${_fr(_rfb)}`;
+    const base=_rm==='fact'?_rfb:_rpb;
+    sub=bv>0?`${_rm==='forecast'?'Прогноз':'Начислено'} ${_fr(base)} + премия ${_fr(bv)}`:(_rm==='forecast'?`Прогноз ФОТ: ${_fr(_rpb)}`:`Начислено ФОТ: ${_fr(_rfb)}`);
     kpis=[['СМЕН ВСЕГО',`${sc}`],['ЧАСОВ',`${+th.toFixed(1)} ч`],['СДЕЛ. РАБОТ',`${pw} ед.`]];
   }else{
-    const st=_monthCalc(pr,S.y,S.m);
-    title=`${pr.name} · ${FMTS.find(x=>x.id===pr.fmt).short}`;
-    sub=bv>0?`Начислено ${_fr(_rm==='fact'?_rfb:_rpb)} + премия ${_fr(bv)}`:(_rm==='forecast'?'Прогноз с учётом оставшихся рабочих дней':(pr.fmt==='mix'?`Часы: ${_fr(st.hrTot)}  ·  Сдельная: ${_fr(st.pwTot)}`:`Начислено за месяц: ${_fr(st.f)}`));
+    const st=_monthCalc(pr,S.y,S.m),dispNm=pr.name&&pr.name!=='Мой профиль'?pr.name:'Личный отчёт';
+    title=`${dispNm} · ${FMTS.find(x=>x.id===pr.fmt).short}`;
+    sub=bv>0?`${_rm==='forecast'?'Прогноз':'Начислено'} ${_fr(_rm==='fact'?_rfb:_rpb)} + премия ${_fr(bv)}`:(_rm==='forecast'?'Прогноз с учётом оставшихся рабочих дней':(pr.fmt==='mix'?`Часы: ${_fr(st.hrTot)}  ·  Сдельная: ${_fr(st.pwTot)}`:`Начислено за месяц: ${_fr(st.f)}`));
     kpis=pr.fmt==='piece'?[['ДНЕЙ',`${st.sc}`],['РАБОТ',`${st.pwCnt} ед.`],['СР. ДЕНЬ',st.sc?_fr(st.f/st.sc):'—']]
       :[['СМЕН',`${st.sc}`],['ВСЕГО ЧАСОВ',`${+st.th.toFixed(1)} ч`],[pr.fmt==='mix'?'СДЕЛЬНЫХ РАБОТ':'СВЕРХУРОЧНО',pr.fmt==='mix'?`${st.pwCnt} ед.`:`${st.ot>0?'+':''}${+st.ot.toFixed(1)} ч`]];
   }
@@ -2744,8 +2792,8 @@ function openReport(){
   let pb=0;
   if(isA){
     const ms=_vtm();if(!ms.length){openDepModal();return}
-    _rfb=Math.round(ms.reduce((a,e)=>a+_monthCalc(e,S.y,S.m).f,0));
-    _rpb=Math.round(ms.reduce((a,e)=>a+_monthCalc(e,S.y,S.m).fc,0));
+    _rfb=Math.round(ms.reduce((a,e)=>{const st=_monthCalc(e,S.y,S.m),pm=_gpm(e,S.y,S.m);return a+st.f+(pm.ib&&st.bn>50?_rbn(st.bn):0)},0));
+    _rpb=Math.round(ms.reduce((a,e)=>{const st=_monthCalc(e,S.y,S.m),pm=_gpm(e,S.y,S.m);return a+st.fc+(pm.ib&&st.bn>50?_rbn(st.bn):0)},0));
     _radv=S.py.on?Math.round(ms.reduce((a,e)=>{const p=_gpm(e,S.y,S.m);return a+(p.ap?p.a:0)},0)):0;
   }else{
     const st=_monthCalc(pr,S.y,S.m),pm=_gpm(pr,S.y,S.m);
@@ -2778,8 +2826,8 @@ async function exportCSV(){
     rows.push(['ИТОГО ФОТ','','',tSc,String(+tTh.toFixed(2)).replace('.',','),String(+tOt.toFixed(2)).replace('.',','),tPw,tF,tAdv,tBon+bv,Math.max(0,tF+tBon+bv-tAdv),nv]);
   }else{
     const st=_monthCalc(pr,S.y,S.m),pm=_gpm(pr,S.y,S.m),td=_dm(S.y,S.m);
-    const adv=S.py.on&&pm.ap?Math.round(pm.a):0;
-    rows.push(['Табель смен',pr.name,`${MN[S.m]} ${S.y}`,FMTS.find(x=>x.id===pr.fmt).name,`Валюта: ${S.cur}`]);
+    const adv=S.py.on&&pm.ap?Math.round(pm.a):0,dispNm=pr.name&&pr.name!=='Мой профиль'?pr.name:'Личный отчёт';
+    rows.push(['Табель смен',dispNm,`${MN[S.m]} ${S.y}`,FMTS.find(x=>x.id===pr.fmt).name,`Валюта: ${S.cur}`]);
     rows.push([]);
     rows.push(['Дата','День','Начало','Конец','Часов','Сверху (ч)','Сдельные работы','Начислено','Тип дня']);
     for(let d=1;d<=td;d++){
@@ -2827,8 +2875,10 @@ $('rsh').addEventListener('click',()=>{
 });
 $('rct').addEventListener('click',async()=>{
   const isA=S.md==='team'&&(S.ae==='ALL'||!S.tm.length),dp=isA?_cd0():null,pr=_cp();
-  const sb=isA?(dp?`Отдел: ${dp.name}`:'Вся команда'):(pr?pr.name:'Мой профиль');
-  const tx=`СМЕНА · ${MN[S.m]} ${S.y}\n${sb}${_radv>0?`\nНачислено: ${_fr(_rfb)}\nАванс: −${_fr(_radv)}`:''}\n${_radv>0?'К доплате':(_rm==='fact'?'Итого по факту':'Прогноз')}: ${_fr(_pn($('rt0').value)||0)}${$('rn0').value?'\n'+$('rn0').value:''}`;
+  const dispNm=pr&&pr.name&&pr.name!=='Мой профиль'?pr.name:'Личный отчёт';
+  const sb=isA?(dp?`Отдел: ${dp.name}`:'Вся команда'):dispNm;
+  const base=_rm==='fact'?_rfb:_rpb;
+  const tx=`СМЕНА · ${MN[S.m]} ${S.y}\n${sb}${_radv>0?`\n${_rm==='fact'?'Начислено':'Прогноз'}: ${_fr(base)}\nАванс: −${_fr(_radv)}`:''}\n${_radv>0?'К доплате':(_rm==='fact'?'Итого по факту':'Прогноз')}: ${_fr(_pn($('rt0').value)||0)}${$('rn0').value?'\n'+$('rn0').value:''}`;
   try{await navigator.clipboard.writeText(tx);toast('Отчёт скопирован')}
   catch(_){
     const t=document.createElement('textarea');t.value=tx;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();
@@ -2854,7 +2904,7 @@ syncUndoBar();
 
 const _after=()=>{
   if(!S.md)op('m-ob');
-  else if(S.md==='personal'&&!_rates(S.me,S.y,S.m).ok){syncSettings();op('m-set')}
+  else if(S.md==='personal'&&!_rates(S.me,S.y,S.m).ok){setSettingsTab('pay');syncSettings();op('m-set')}
 };
 const _enter=()=>{
   if(S.sp)runSplash(_after);
